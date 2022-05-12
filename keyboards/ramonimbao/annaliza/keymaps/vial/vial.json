@@ -2,7 +2,7 @@
 	"name": "Anna Liza",
 	"vendorId": "0xB16B",
 	"productId": "0x0128",
-	"lighting": "qmk_rgblight",
+	"lighting": "vialrgb",
 	"matrix": { "rows": 12, "cols": 9 },
 	"layouts": {
 		"keymap":
