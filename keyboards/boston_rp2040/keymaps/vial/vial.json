@@ -6,8 +6,7 @@
         "rows": 7,
         "cols": 19
     },
-    "lighting": "qmk_backlight",
-    "lighting": "qmk_rgblight",
+    "lighting": "vialrgb",
 
     "layouts": {
         "labels":[
