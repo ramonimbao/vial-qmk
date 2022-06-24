@@ -21,7 +21,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 /* USB Device descriptor parameter */
 #define VENDOR_ID 0xD812
-#define PRODUCT_ID 0x0010
+#define PRODUCT_ID 0x1010
 #define DEVICE_VER 0x0001
 #define MANUFACTURER Neil Brian Ramirez
 #define PRODUCT Adellein
